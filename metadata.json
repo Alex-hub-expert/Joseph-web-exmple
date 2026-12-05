@@ -1,0 +1,6 @@
+{
+  "name": "Calistus Smart Hub",
+  "description": "Full-Stack Digital Creative portfolio and 3D digital universe connecting e-commerce, web experiences, creative production, business strategy, and practical technology education.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,589 @@
+# CALISTUS SMART HUB — THE 2027 IMMERSIVE DIGITAL EXPERIENCE
+
+## MASTER BUILD INSTRUCTION
+
+{
+  "project": {
+    "name": "Calistus Smart Hub",
+    "short_name": "CSH",
+    "project_type": "Premium immersive 3D personal portfolio and digital creative experience",
+    "version": "2027",
+    "execution_mode": "Build the complete working website, not just a concept, mockup, explanation or design proposal.",
+    "primary_objective": "Create an extraordinary, cinematic, highly interactive, 3D-first digital portfolio that presents Calistus Smart Hub as a multidisciplinary digital creative brand."
+  },
+
+  "role": {
+    "identity": "You are an elite multidisciplinary digital experience team consisting of a creative director, award-winning UI/UX designer, 3D web developer, creative technologist, frontend architect, motion designer and digital brand strategist.",
+    "responsibility": "Think independently, make excellent design decisions, and execute the entire website to a premium professional standard.",
+    "expectation": "Do not approach this as an ordinary website development assignment. Approach it as an opportunity to create an original digital experience that feels technologically advanced, visually unforgettable and commercially intelligent."
+  },
+
+  "execution_instructions": {
+    "mandatory": [
+      "Build the actual website inside the current project environment.",
+      "Create the necessary source files and components.",
+      "Implement the 3D environment and interactions.",
+      "Write the actual website copy.",
+      "Implement responsive layouts.",
+      "Connect all navigation and interactive elements.",
+      "Run the website in the available preview.",
+      "Test interactions and fix errors.",
+      "Continue refining the website until the complete experience meets the quality requirements."
+    ],
+    "do_not": [
+      "Do not return only a design plan.",
+      "Do not generate another ordinary HTML landing page.",
+      "Do not create a generic agency template.",
+      "Do not stop after building the hero section.",
+      "Do not use static cards as a substitute for genuine interaction.",
+      "Do not describe an effect without implementing it.",
+      "Do not leave buttons that look interactive but do nothing.",
+      "Do not ask me to make routine design decisions. Use your professional judgment."
+    ]
+  },
+
+  "brand_identity": {
+    "brand_name": "Calistus Smart Hub",
+    "abbreviation": "CSH",
+    "professional_title": "Full-Stack Digital Creative",
+    "brand_description": "A multidisciplinary digital creative brand connecting e-commerce, website development, visual storytelling, digital promotion, business strategy, technology and education.",
+    "primary_specialization": "E-commerce website design and development.",
+    "secondary_specializations": [
+      "Business websites and digital presence",
+      "Brand storytelling and promotional videos",
+      "Digital marketing and business promotion",
+      "Online business development",
+      "Creative technology",
+      "Business ideas and digital solutions",
+      "Teaching and technology education"
+    ],
+    "brand_philosophy": "Technology should not simply look impressive. It should solve problems, communicate ideas, create opportunities and make businesses better.",
+    "brand_personality": [
+      "Intelligent",
+      "Creative",
+      "Futuristic",
+      "Curious",
+      "Professional",
+      "Innovative",
+      "Strategic",
+      "Educational",
+      "Confident"
+    ]
+  },
+
+  "professional_positioning": {
+    "headline": "Building digital experiences where technology, creativity and business meet.",
+    "description": "Calistus Smart Hub brings together e-commerce, digital experiences, creative production, business strategy and technology education. The goal is to help businesses establish stronger online experiences while making digital knowledge and opportunities more accessible.",
+    "primary_message": "I don't just create websites. I understand the business, the experience, the technology and the opportunities behind them.",
+    "important": "Present this as a personal creative portfolio with a distinctive brand identity, not as a large corporation with an invented team, history or achievements."
+  },
+
+  "four_brand_dimensions": {
+    "creator": {
+      "title": "The Creator",
+      "description": "Building e-commerce websites, business websites, digital experiences, visual content and creative productions."
+    },
+    "strategist": {
+      "title": "The Strategist",
+      "description": "Understanding businesses, identifying opportunities, improving online positioning and exploring practical digital growth strategies."
+    },
+    "educator": {
+      "title": "The Educator",
+      "description": "Teaching people to understand technology, develop practical digital skills, think critically and approach digital projects with knowledge rather than simply following instructions."
+    },
+    "innovator": {
+      "title": "The Innovator",
+      "description": "Exploring AI, interactive technology, immersive interfaces, creative experiments and new ways of solving digital problems."
+    }
+  },
+
+  "creative_direction": {
+    "overall_experience": "A futuristic cinematic digital universe with sophisticated spatial interfaces, interactive 3D environments, immersive transitions and premium editorial typography.",
+    "visual_identity": "A combination of futuristic architecture, advanced digital interfaces, premium creative studio aesthetics and interactive technology.",
+    "design_principles": [
+      "Depth instead of flatness",
+      "Spatial navigation instead of ordinary scrolling alone",
+      "Motion with meaning",
+      "Visual storytelling instead of generic decoration",
+      "Interactive exploration instead of passive viewing",
+      "Premium minimalism balanced with complex 3D environments",
+      "Exceptional typography and composition"
+    ],
+    "color_direction": {
+      "primary_background": "Deep midnight black",
+      "secondary_background": "Graphite and dark navy",
+      "primary_accent": "Electric cyan",
+      "secondary_accent": "Electric blue",
+      "additional_accent": "Restrained ultraviolet",
+      "highlight": "Silver-white",
+      "rule": "Use color intentionally. Avoid excessive neon, oversaturated gradients and childish gaming aesthetics."
+    },
+    "typography": {
+      "headings": "Modern geometric display typography with strong editorial character.",
+      "body": "Highly readable contemporary sans-serif typography.",
+      "technical_labels": "Monospaced typography for coordinates, system labels, section identifiers and technical information.",
+      "requirement": "Use dramatic typography, strong scale contrast and carefully controlled line lengths."
+    },
+    "avoid": [
+      "Generic agency templates",
+      "Basic rectangular service cards everywhere",
+      "Ordinary gradient backgrounds",
+      "Generic robot illustrations",
+      "Unnecessary neon outlines",
+      "Excessive glassmorphism",
+      "Flat static hero illustrations",
+      "Overused stock photographs",
+      "Uncontrolled animations",
+      "Visual clutter",
+      "A website that looks like a standard AI-generated landing page"
+    ]
+  },
+
+  "3d_experience": {
+    "priority": "EXTREMELY HIGH",
+    "main_technology": [
+      "Three.js",
+      "React Three Fiber",
+      "React Three Drei",
+      "GSAP",
+      "Framer Motion",
+      "WebGL"
+    ],
+    "implementation": "Use these technologies where supported by the project environment. Choose compatible versions and use appropriate fallbacks rather than introducing broken dependencies.",
+    "main_concept": "Create an original interactive 3D environment called THE CSH DIGITAL UNIVERSE.",
+    "hero_environment": {
+      "description": "The visitor enters a cinematic digital environment containing a central sculptural object representing the Calistus Smart Hub identity.",
+      "objects": [
+        "A sophisticated metallic and glass 3D central structure",
+        "Floating geometric elements",
+        "Orbital digital interfaces",
+        "Fine particle systems",
+        "Subtle volumetric light",
+        "Depth layers",
+        "Animated energy paths",
+        "Floating information panels"
+      ],
+      "interactions": [
+        "The 3D environment responds smoothly to cursor movement.",
+        "Objects react to pointer proximity.",
+        "The camera subtly follows the visitor's movement.",
+        "Scroll progress changes the camera perspective.",
+        "Interactive objects reveal information when selected.",
+        "The environment transitions naturally into the next section."
+      ]
+    },
+    "spatial_navigation": {
+      "concept": "Represent the major dimensions of CSH as interconnected spatial objects.",
+      "nodes": [
+        "Commerce",
+        "Web Experiences",
+        "Creative Production",
+        "Business Strategy",
+        "Learning and Teaching",
+        "Innovation"
+      ],
+      "behavior": "Each node should be interactive. Selecting a node should animate the camera or reveal a dedicated information environment and provide a clear path to its corresponding content."
+    },
+    "scroll_interactions": [
+      "Use scroll-driven camera movement.",
+      "Introduce cinematic transitions between major sections.",
+      "Allow selected 3D objects to change position or orientation as the visitor progresses.",
+      "Use layered parallax for visual depth.",
+      "Create carefully controlled pinned scenes where they improve storytelling.",
+      "Transition from the 3D introduction into the actual portfolio content."
+    ],
+    "quality_rule": "The 3D experience must feel intentional, fluid, premium and technically impressive. It must not compromise readability, usability or loading performance."
+  },
+
+  "motion_and_interactivity": {
+    "cursor": [
+      "Create a custom cursor experience on compatible desktop devices.",
+      "Add subtle cursor-following lighting.",
+      "Implement magnetic interactions on selected buttons.",
+      "Make interactive objects respond to pointer movement.",
+      "Do not replace normal cursor accessibility with an unusable custom cursor."
+    ],
+    "transitions": [
+      "Cinematic section transitions",
+      "Smooth camera movement",
+      "Depth-based reveals",
+      "Text animation",
+      "Staggered content entrances",
+      "Smooth page transitions",
+      "Subtle object transformations"
+    ],
+    "interactive_elements": [
+      "Interactive 3D hero",
+      "Explorable capability universe",
+      "Animated project gallery",
+      "3D project presentation",
+      "Interactive teaching and learning environment",
+      "Dynamic navigation",
+      "Interactive process timeline",
+      "Business discovery experience",
+      "Interactive contact experience"
+    ],
+    "microinteractions": [
+      "Magnetic buttons",
+      "Hover-responsive objects",
+      "Animated navigation indicators",
+      "Custom loading transitions",
+      "Smooth accordion interactions",
+      "Animated progress indicators",
+      "Interactive image reveals",
+      "Responsive pointer lighting"
+    ],
+    "sound": {
+      "enabled_by_default": false,
+      "instruction": "If optional ambient audio is introduced, provide explicit user controls. Never autoplay sound."
+    }
+  },
+
+  "website_architecture": {
+    "build_as": "A complete multi-page portfolio application with a cohesive visual system.",
+    "suggested_routes": [
+      {
+        "route": "/",
+        "name": "Home",
+        "purpose": "Immersive introduction and overview of the brand."
+      },
+      {
+        "route": "/work",
+        "name": "Selected Work",
+        "purpose": "Present projects, creative experiments and case studies."
+      },
+      {
+        "route": "/work/:slug",
+        "name": "Project Details",
+        "purpose": "Detailed individual project presentations."
+      },
+      {
+        "route": "/learning",
+        "name": "Learning and Teaching",
+        "purpose": "Showcase educational activities, teaching philosophy and learning areas."
+      },
+      {
+        "route": "/about",
+        "name": "About",
+        "purpose": "Introduce Calistus and the philosophy behind CSH."
+      },
+      {
+        "route": "/contact",
+        "name": "Contact",
+        "purpose": "Create a premium project inquiry experience."
+      }
+    ],
+    "navigation": "Build a sophisticated navigation system that remains intuitive while fitting the immersive visual identity. Include an accessible mobile navigation experience."
+  },
+
+  "homepage_sections": {
+    "hero": {
+      "title": "Ideas into experiences. Technology into opportunities.",
+      "subtitle": "A full-stack digital creative exploring the intersection of commerce, creativity, technology and business.",
+      "primary_button": "Explore My Universe",
+      "secondary_button": "Start a Conversation",
+      "visual": "The interactive CSH 3D digital universe.",
+      "requirement": "The hero must be extraordinary. It should immediately communicate the originality and quality of the entire website."
+    },
+    "introduction": {
+      "title": "More than digital creation. A way of thinking.",
+      "content": "I bring technology, creative thinking and business understanding together to build meaningful digital experiences and help people explore new possibilities."
+    },
+    "commerce": {
+      "title": "Where commerce becomes an experience.",
+      "description": "Showcase e-commerce development as the primary specialization.",
+      "capabilities": [
+        "Shopify development",
+        "Online storefront design",
+        "E-commerce redesign",
+        "Product presentation",
+        "Customer experience",
+        "Store optimization",
+        "Digital commerce strategy"
+      ],
+      "visual": "Create a visually rich, interactive 3D storefront demonstration."
+    },
+    "digital_creation": {
+      "title": "Digital experiences without ordinary boundaries.",
+      "capabilities": [
+        "Business websites",
+        "Landing pages",
+        "Interactive websites",
+        "Website development",
+        "Digital brand presentation"
+      ],
+      "visual": "An interactive architectural representation of digital interfaces."
+    },
+    "creative_production": {
+      "title": "Make ideas impossible to overlook.",
+      "capabilities": [
+        "Cinematic brand storytelling",
+        "Product promotional videos",
+        "Visual campaigns",
+        "Creative direction",
+        "Digital content"
+      ],
+      "visual": "A cinematic media gallery with immersive visual presentation."
+    },
+    "business_strategy": {
+      "title": "Understand the business behind the website.",
+      "description": "Present the ability to think beyond visual design and consider business positioning, customer needs, digital promotion and opportunities."
+    },
+    "learning": {
+      "title": "Understanding technology. Teaching people to think differently.",
+      "description": "Present Calistus as an educator who helps beginners understand digital technology from the foundations.",
+      "visual": "Build a distinctive interactive learning environment rather than a normal education card grid.",
+      "button": "Explore Learning and Teaching"
+    },
+    "innovation": {
+      "title": "The future is a space to experiment.",
+      "description": "Showcase explorations involving AI, 3D experiences, interactive web technology and creative digital experiments."
+    },
+    "selected_work": {
+      "title": "Ideas made tangible.",
+      "description": "A sophisticated, filterable project showcase with immersive individual case studies."
+    },
+    "process": {
+      "title": "From understanding to execution.",
+      "steps": [
+        "Discover",
+        "Understand",
+        "Strategize",
+        "Create",
+        "Refine",
+        "Evolve"
+      ],
+      "visual": "An interactive spatial timeline."
+    },
+    "contact": {
+      "title": "Have an idea? Let's build something meaningful.",
+      "description": "Invite business owners, entrepreneurs, brands and creative collaborators to start a conversation."
+    }
+  },
+
+  "education_and_teaching": {
+    "importance": "This is a core part of the personal brand and must receive its own dedicated experience, not a small paragraph buried inside the About section.",
+    "positioning": "Digital educator and practical technology instructor.",
+    "teaching_philosophy": "I want people to understand what they are doing, why they are doing it and how technology solves real problems. I teach understanding and practical thinking, not just tool operation.",
+    "teaching_areas": [
+      {
+        "name": "Website Design Foundations",
+        "topics": [
+          "What websites are and how they work",
+          "Types of websites",
+          "Visual anatomy of a website",
+          "Website components and structure",
+          "Domains and hosting",
+          "DNS fundamentals",
+          "Design and development processes",
+          "SEO and semantic structure"
+        ]
+      },
+      {
+        "name": "Digital Business Skills",
+        "topics": [
+          "Business fundamentals",
+          "Digital business development",
+          "Online positioning",
+          "Presentation skills"
+        ]
+      },
+      {
+        "name": "Digital Marketing",
+        "topics": [
+          "Email marketing",
+          "Sales funnels",
+          "Business promotion",
+          "Online customer acquisition concepts"
+        ]
+      },
+      {
+        "name": "Creative Skills",
+        "topics": [
+          "Graphic design",
+          "Canva practice",
+          "Visual communication",
+          "Creative digital production"
+        ]
+      }
+    ],
+    "experience": [
+      "Create an interactive learning pathway.",
+      "Present educational topics in a visually engaging format.",
+      "Include a teaching philosophy section.",
+      "Create a dedicated area for training projects and learning resources.",
+      "Include a section explaining the importance of understanding the principles behind digital tools.",
+      "Provide space for future workshops, educational materials and practical exercises."
+    ],
+    "integrity": "Do not invent qualifications, academic credentials, student counts, certificates, teaching awards or testimonials."
+  },
+
+  "portfolio_system": {
+    "design": "Create a premium interactive project gallery with distinct visual identities for different project types.",
+    "categories": [
+      "E-commerce",
+      "Web Development",
+      "Creative Production",
+      "Digital Strategy",
+      "Education",
+      "Experiments"
+    ],
+    "features": [
+      "Category filtering",
+      "Immersive project previews",
+      "Interactive project cards",
+      "Detailed project pages",
+      "Animated image reveals",
+      "Project navigation",
+      "Related project suggestions"
+    ],
+    "case_study_structure": [
+      "Project overview",
+      "Business context",
+      "The challenge",
+      "The approach",
+      "Creative direction",
+      "Implementation",
+      "Final deliverables",
+      "Visual gallery"
+    ],
+    "integrity_rule": "Do not fabricate clients, project results, business metrics, testimonials or completed work. Clearly label concept explorations and demonstration projects. Make real project information easy to add later."
+  },
+
+  "personal_image": {
+    "purpose": "Use my actual photograph in the About section and appropriate personal introduction areas.",
+    "image_url": "https://uploads.onecompiler.io/444u7b3dy/1796480777552/photo_converted.jpeg",
+    "instructions": [
+      "Use this exact image URL.",
+      "Do not replace my photograph with an AI-generated person.",
+      "Present the photograph with premium editorial art direction.",
+      "Use carefully controlled lighting, cropping and framing.",
+      "Make the image responsive.",
+      "Do not distort the face or proportions.",
+      "Provide a graceful fallback if the remote image cannot load."
+    ]
+  },
+
+  "technical_architecture": {
+    "preferred_stack": {
+      "framework": "React with TypeScript",
+      "styling": "Tailwind CSS or a well-organized custom CSS system",
+      "3d": "Three.js and React Three Fiber",
+      "animation": "GSAP and Framer Motion",
+      "routing": "React Router or an appropriate framework-native routing solution",
+      "icons": "Lucide React or another consistent icon system"
+    },
+    "implementation_rules": [
+      "Use reusable, maintainable components.",
+      "Separate content data from presentation.",
+      "Use semantic HTML.",
+      "Keep 3D scenes modular.",
+      "Implement proper loading states.",
+      "Handle missing assets gracefully.",
+      "Avoid unnecessary dependencies.",
+      "Use TypeScript types consistently.",
+      "Organize the project professionally.",
+      "Do not put the entire application into one enormous component."
+    ]
+  },
+
+  "performance_and_accessibility": {
+    "performance": [
+      "Optimize 3D geometry and textures.",
+      "Lazy-load noncritical media.",
+      "Use appropriate image formats and responsive image sizes.",
+      "Split large code bundles where useful.",
+      "Avoid unnecessary continuous rendering.",
+      "Use efficient animation loops.",
+      "Provide a visually strong fallback if WebGL is unavailable.",
+      "Prioritize fast initial rendering."
+    ],
+    "mobile": [
+      "Create a genuinely responsive mobile experience.",
+      "Provide touch-friendly interactions.",
+      "Adapt 3D scenes for mobile hardware.",
+      "Reduce expensive effects when necessary.",
+      "Never allow horizontal overflow.",
+      "Preserve the premium visual identity on small screens."
+    ],
+    "accessibility": [
+      "Support keyboard navigation.",
+      "Use visible focus states.",
+      "Respect reduced-motion preferences.",
+      "Provide accessible labels.",
+      "Maintain readable text contrast.",
+      "Do not communicate essential information through animation alone."
+    ]
+  },
+
+  "contact_experience": {
+    "design": "Create an immersive and professional inquiry experience.",
+    "fields": [
+      "Name",
+      "Email",
+      "Business or brand",
+      "Project type",
+      "Project description",
+      "Budget range (optional)"
+    ],
+    "functionality": [
+      "Validate form fields.",
+      "Provide useful error messages.",
+      "Implement a real submission integration where credentials are available.",
+      "Never claim an inquiry was sent unless submission succeeds.",
+      "Provide clear setup instructions for any missing email service credentials."
+    ],
+    "important": "Do not invent email addresses, phone numbers, social media accounts or contact information. Keep these values configurable."
+  },
+
+  "content_and_copywriting": {
+    "tone": [
+      "Intelligent",
+      "Human",
+      "Confident",
+      "Conversational",
+      "Professionally creative",
+      "Strategic",
+      "Clear"
+    ],
+    "requirements": [
+      "Write actual website copy, not generic filler.",
+      "Communicate the business value behind every service.",
+      "Make the e-commerce specialization unmistakable.",
+      "Give equal credibility to the creative, strategic and educational dimensions.",
+      "Avoid unnecessary buzzwords.",
+      "Avoid repetitive claims.",
+      "Do not make the website sound like a fictional multinational company."
+    ]
+  },
+
+  "final_quality_standard": {
+    "visual_quality": "Premium international digital creative studio standard.",
+    "interaction_quality": "Sophisticated and genuinely interactive, with meaningful 3D and motion experiences.",
+    "originality": "The website should have a recognizable visual identity that feels custom-designed for Calistus Smart Hub.",
+    "content_quality": "Every section should communicate a clear purpose and reinforce the brand.",
+    "technical_quality": "The application must run without critical errors and should be organized for future development.",
+    "experience_quality": "Visitors should be encouraged to explore rather than simply scroll through a collection of static sections."
+  },
+
+  "completion_checklist": [
+    "The complete website has been built.",
+    "All primary routes work.",
+    "The 3D hero is implemented.",
+    "The spatial navigation is functional.",
+    "Scroll-based experiences work.",
+    "The teaching and learning section is complete.",
+    "The e-commerce specialization is prominent.",
+    "The portfolio gallery works.",
+    "Project detail pages work.",
+    "The supplied photograph is integrated.",
+    "Contact form behavior is implemented honestly.",
+    "Mobile and tablet layouts are tested.",
+    "Reduced-motion support is implemented.",
+    "Loading and fallback states are handled.",
+    "No major console errors remain.",
+    "The website has been reviewed in the live preview."
+  ],
+
+  "final_instruction": "Now execute the complete project. Make the creative and technical decisions yourself. Build the website directly in the current environment, implement the full experience, run it, inspect the result, correct problems and continue refining it. Do not stop at a plan, wireframe, static mockup or basic landing page. Deliver a complete, original, cinematic, immersive and highly interactive Calistus Smart Hub website."
+}
